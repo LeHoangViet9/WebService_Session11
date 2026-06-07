@@ -1,0 +1,12 @@
+2026-06-03 20:32:47.516 [restartedMain] INFO  c.r.session11.Session11Application - Starting Session11Application using Java 21.0.9 with PID 32204 (D:\Rikkei\Web Services\BaiTap\Session11\Session11\build\classes\java\main started by LE HOANG VIET in D:\Rikkei\Web Services\BaiTap\Session11\Session11)
+2026-06-03 20:32:47.517 [restartedMain] INFO  c.r.session11.Session11Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-03 20:32:50.990 [restartedMain] INFO  c.r.session11.Session11Application - Started Session11Application in 3.837 seconds (process running for 4.278)
+2026-06-03 20:33:56.332 [restartedMain] INFO  c.r.session11.Session11Application - Starting Session11Application using Java 21.0.9 with PID 32204 (D:\Rikkei\Web Services\BaiTap\Session11\Session11\build\classes\java\main started by LE HOANG VIET in D:\Rikkei\Web Services\BaiTap\Session11\Session11)
+2026-06-03 20:33:56.335 [restartedMain] INFO  c.r.session11.Session11Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-03 20:33:57.140 [restartedMain] INFO  c.r.session11.Session11Application - Started Session11Application in 0.869 seconds (process running for 70.427)
+2026-06-03 20:34:04.556 [restartedMain] INFO  c.r.session11.Session11Application - Starting Session11Application using Java 21.0.9 with PID 13796 (D:\Rikkei\Web Services\BaiTap\Session11\Session11\build\classes\java\main started by LE HOANG VIET in D:\Rikkei\Web Services\BaiTap\Session11\Session11)
+2026-06-03 20:34:04.558 [restartedMain] INFO  c.r.session11.Session11Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-03 20:34:06.896 [restartedMain] INFO  c.r.session11.Session11Application - Started Session11Application in 2.651 seconds (process running for 3.088)
+2026-06-03 20:42:51.388 [restartedMain] [] INFO  c.r.session11.Session11Application - Starting Session11Application using Java 21.0.9 with PID 33008 (D:\Rikkei\Web Services\BaiTap\Session11\Session11\build\classes\java\main started by LE HOANG VIET in D:\Rikkei\Web Services\BaiTap\Session11\Session11)
+2026-06-03 20:42:51.390 [restartedMain] [] INFO  c.r.session11.Session11Application - No active profile set, falling back to 1 default profile: "default"
+2026-06-03 20:42:55.404 [restartedMain] [] INFO  c.r.session11.Session11Application - Started Session11Application in 4.351 seconds (process running for 4.814)
